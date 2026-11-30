@@ -18,5 +18,15 @@
    "Ukendt": 2177,
    "UnderUdarbejdelse": 56
   }
+ },
+ {
+  "dato": "2026-11-29",
+  "veteranbiler_registreret": 62443,
+  "personbiler_status": {
+   "Afmeldt": 1131494,
+   "Registreret": 62443,
+   "Ukendt": 2167,
+   "UnderUdarbejdelse": 56
+  }
  }
 ]
